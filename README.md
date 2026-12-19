@@ -6,4 +6,4 @@
 
 Entry for [make.fun One Image: A Friendly Robot Trying to Bake Bread](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef).
 
-A tiny, earnest kitchen robot dusted in flour proudly holds a hilariously lopsided sourdough loaf. `main.py` writes the 1024x1024 picture to `/output/entry.png`.
+A tiny, earnest kitchen robot dusted in flour proudly holds a hilariously lopsided sourdough loaf like a trophy, steam curling into a heart. `main.py` writes the 1024x1024 picture to `/output/entry.png`.
